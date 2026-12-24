@@ -44,7 +44,7 @@ The question-and-answer part needs an [OpenRouter](https://openrouter.ai/keys) k
 - The plan is mine. The dates (4 May to 26 July 2026), exercises, calories and weather location are written into the code, so you'd change them in `programme.py` and `weather.py`. My height and weight are in the prompt in `main.py`.
 - There is no login. Anyone on the same WiFi can open it, so don't put it on the internet.
 - There are no automated tests.
-- It isn't medical advice. The injury rules come from articles and papers I read, listed in `research/citations.json`.
+- It isn't medical advice. The injury rules point to sources listed in `research/citations.json`, but all 283 entries there are still marked to be verified, so don't treat them as checked references.
 
 ## Where things are
 
